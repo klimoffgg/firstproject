@@ -1,0 +1,23 @@
+.box {
+    width: 150px;
+    height: 150px;
+    border-width: 3px;
+    border-style: solid;
+    border-radius: 15px;
+    border-color: red;
+    padding: 20px;
+    margin: 50px;
+    text-align: center;
+}
+
+.red {
+    background-color: red;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.yellow {
+    background-color: yellow;
+}
